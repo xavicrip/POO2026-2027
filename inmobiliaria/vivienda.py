@@ -1,4 +1,6 @@
 # Clase Vivienda
+from inmueble import Inmueble
+
 class Vivienda(Inmueble):
     def __init__(self, codigo, direccion, precio, cantidad_habitaciones):
         super().__init__(codigo, direccion, precio)
